@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-groq
+chromadb
+sentence-transformers
+transformers
+pytesseract
+pdf2image
+pillow
+opencv-python
+python-dotenv
+pypdf
